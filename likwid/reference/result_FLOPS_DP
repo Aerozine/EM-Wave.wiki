@@ -1,0 +1,33 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.0511 seconds)     Computing time step 100/500 (ETA: 0.93406 seconds)     Computing time step 150/500 (ETA: 0.816508 seconds)     Computing time step 200/500 (ETA: 0.69618 seconds)     Computing time step 250/500 (ETA: 0.5657 seconds)     Computing time step 300/500 (ETA: 0.447061 seconds)     Computing time step 350/500 (ETA: 0.337424 seconds)     Computing time step 400/500 (ETA: 0.225912 seconds)     Computing time step 450/500 (ETA: 0.112531 seconds)     
+Done: 1.12409 seconds (111.201 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: FLOPS_DP
++---------------------------+---------+-------------+
+|           Event           | Counter |  HWThread 0 |
++---------------------------+---------+-------------+
+|      ACTUAL_CPU_CLOCK     |  FIXC1  |  5615447840 |
+|       MAX_CPU_CLOCK       |  FIXC2  |  5072482755 |
+|    RETIRED_INSTRUCTIONS   |   PMC0  | 22041812446 |
+|    CPU_CLOCKS_UNHALTED    |   PMC1  |  5358344325 |
+| RETIRED_SSE_AVX_FLOPS_ALL |   PMC2  |  1492537172 |
+|           MERGE           |   PMC3  |           0 |
++---------------------------+---------+-------------+
+
++----------------------+------------+
+|        Metric        | HWThread 0 |
++----------------------+------------+
+|  Runtime (RDTSC) [s] |     2.4183 |
+| Runtime unhalted [s] |     1.2503 |
+|      Clock [MHz]     |  4972.2290 |
+|          CPI         |     0.2431 |
+|     DP [MFLOP/s]     |   617.1746 |
++----------------------+------------+
+

@@ -1,0 +1,73 @@
+Solving problem 1:
+ - space 3.125m x 3.125m (dx=0.00625, dy=0.00625; nx=500, ny=500)
+ - time 3.68285e-09s (dt=7.3657e-12, nt=500)
+Computing time step 50/500 (ETA: 0.038907 seconds)     Computing time step 100/500 (ETA: 0.063552 seconds)     Computing time step 150/500 (ETA: 0.046753 seconds)     Computing time step 200/500 (ETA: 0.039219 seconds)     Computing time step 250/500 (ETA: 0.030247 seconds)     Computing time step 300/500 (ETA: 0.0232427 seconds)     Computing time step 350/500 (ETA: 0.0167027 seconds)     Computing time step 400/500 (ETA: 0.032665 seconds)     Computing time step 450/500 (ETA: 0.0149672 seconds)     
+
+Performance : 
+	- Time : 0.162882
+	- MUpdates/s : 767.427
+Group: 1
++----------------------+---------+------------+------------+
+|         Event        | Counter | pop-os:0:0 | pop-os:1:1 |
++----------------------+---------+------------+------------+
+|   ACTUAL_CPU_CLOCK   |  FIXC1  | 1122879557 | 2560484171 |
+|     MAX_CPU_CLOCK    |  FIXC2  | 1066122405 | 2413209150 |
+| RETIRED_INSTRUCTIONS |   PMC0  | 2579239381 | 8209924812 |
+|  CPU_CLOCKS_UNHALTED |   PMC1  |  775361518 | 2201120986 |
+|      CAS_CMD_ANY     |  UMC0C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC1C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC2C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC3C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC4C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC5C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC6C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC7C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC8C0 |          0 |          0 |
+|      CAS_CMD_ANY     |  UMC9C0 |          0 |          0 |
+|      CAS_CMD_ANY     | UMC10C0 |          0 |          0 |
+|      CAS_CMD_ANY     | UMC11C0 |          0 |          0 |
++----------------------+---------+------------+------------+
+
++---------------------------+---------+-------------+------------+------------+--------------+
+|           Event           | Counter |     Sum     |     Min    |     Max    |      Avg     |
++---------------------------+---------+-------------+------------+------------+--------------+
+|   ACTUAL_CPU_CLOCK STAT   |  FIXC1  |  3683363728 | 1122879557 | 2560484171 |   1841681864 |
+|     MAX_CPU_CLOCK STAT    |  FIXC2  |  3479331555 | 1066122405 | 2413209150 | 1.739666e+09 |
+| RETIRED_INSTRUCTIONS STAT |   PMC0  | 10789164193 | 2579239381 | 8209924812 | 5.394582e+09 |
+|  CPU_CLOCKS_UNHALTED STAT |   PMC1  |  2976482504 |  775361518 | 2201120986 |   1488241252 |
+|      CAS_CMD_ANY STAT     |  UMC0C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC1C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC2C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC3C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC4C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC5C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC6C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC7C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC8C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     |  UMC9C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     | UMC10C0 |           0 |          0 |          0 |            0 |
+|      CAS_CMD_ANY STAT     | UMC11C0 |           0 |          0 |          0 |            0 |
++---------------------------+---------+-------------+------------+------------+--------------+
+
++-----------------------------+------------+------------+
+|            Metric           | pop-os:0:0 | pop-os:1:1 |
++-----------------------------+------------+------------+
+|     Runtime (RDTSC) [s]     |     1.4861 |     1.4862 |
+|     Runtime unhalted [s]    |     0.2501 |     0.5703 |
+|         Clock [MHz]         |  4728.7462 |  4763.7566 |
+|             CPI             |     0.3006 |     0.2681 |
+| Memory bandwidth [MBytes/s] |          0 |          0 |
+| Memory data volume [GBytes] |          0 |          0 |
++-----------------------------+------------+------------+
+
++----------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+|              Metric              |    Sum    |    Min    |    Max    |    Avg    |  %ile 25  |  %ile 50  |  %ile 75  |
++----------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+|     Runtime (RDTSC) [s] STAT     |    2.9723 |    1.4861 |    1.4862 |    1.4861 |    1.4861 |    1.4861 |    1.4862 |
+|     Runtime unhalted [s] STAT    |    0.8204 |    0.2501 |    0.5703 |    0.4102 |    0.2501 |    0.2501 |    0.5703 |
+|         Clock [MHz] STAT         | 9492.5028 | 4728.7462 | 4763.7566 | 4746.2514 | 4728.7462 | 4728.7462 | 4763.7566 |
+|             CPI STAT             |    0.5687 |    0.2681 |    0.3006 |    0.2843 |    0.2681 |    0.2681 |    0.3006 |
+| Memory bandwidth [MBytes/s] STAT |         0 |         0 |         0 |         0 |         0 |         0 |         0 |
+| Memory data volume [GBytes] STAT |         0 |         0 |         0 |         0 |         0 |         0 |         0 |
++----------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+

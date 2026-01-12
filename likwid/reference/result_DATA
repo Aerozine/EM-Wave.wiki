@@ -1,0 +1,34 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.04861 seconds)     Computing time step 100/500 (ETA: 0.931328 seconds)     Computing time step 150/500 (ETA: 0.814497 seconds)     Computing time step 200/500 (ETA: 0.698091 seconds)     Computing time step 250/500 (ETA: 0.577358 seconds)     Computing time step 300/500 (ETA: 0.462727 seconds)     Computing time step 350/500 (ETA: 0.347628 seconds)     Computing time step 400/500 (ETA: 0.231865 seconds)     Computing time step 450/500 (ETA: 0.116004 seconds)     
+Done: 1.16178 seconds (107.594 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: DATA
++----------------------------+---------+-------------+
+|            Event           | Counter |  HWThread 0 |
++----------------------------+---------+-------------+
+|      ACTUAL_CPU_CLOCK      |  FIXC1  |  5614740932 |
+|        MAX_CPU_CLOCK       |  FIXC2  |  5253179040 |
+|    RETIRED_INSTRUCTIONS    |   PMC0  | 22040706568 |
+|     CPU_CLOCKS_UNHALTED    |   PMC1  |  5354966981 |
+|      LS_DISPATCH_LOADS     |   PMC2  | 10423538394 |
+|     LS_DISPATCH_STORES     |   PMC3  |   754557701 |
+| LS_DISPATCH_LOAD_OP_STORES |   PMC4  |   377718291 |
++----------------------------+---------+-------------+
+
++----------------------+------------+
+|        Metric        | HWThread 0 |
++----------------------+------------+
+|  Runtime (RDTSC) [s] |     3.1159 |
+| Runtime unhalted [s] |     1.2501 |
+|      Clock [MHz]     |  4800.5827 |
+|          CPI         |     0.2430 |
+|  Load to store ratio |     9.5394 |
++----------------------+------------+
+

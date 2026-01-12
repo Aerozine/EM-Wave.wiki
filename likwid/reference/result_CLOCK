@@ -1,0 +1,33 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.04949 seconds)     Computing time step 100/500 (ETA: 0.931608 seconds)     Computing time step 150/500 (ETA: 0.815278 seconds)     Computing time step 200/500 (ETA: 0.698911 seconds)     Computing time step 250/500 (ETA: 0.58244 seconds)     Computing time step 300/500 (ETA: 0.466587 seconds)     Computing time step 350/500 (ETA: 0.349864 seconds)     Computing time step 400/500 (ETA: 0.233352 seconds)     Computing time step 450/500 (ETA: 0.116737 seconds)     
+Done: 1.16724 seconds (107.091 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: CLOCK
++----------------------+---------+-------------+
+|         Event        | Counter |  HWThread 0 |
++----------------------+---------+-------------+
+|   ACTUAL_CPU_CLOCK   |  FIXC1  |  5604764552 |
+|     MAX_CPU_CLOCK    |  FIXC2  |  5262774975 |
+| RETIRED_INSTRUCTIONS |   PMC0  | 22039133580 |
+|  CPU_CLOCKS_UNHALTED |   PMC1  |  5354113752 |
+|    RAPL_PKG_ENERGY   |   PWR1  |     42.9003 |
++----------------------+---------+-------------+
+
++----------------------+------------+
+|        Metric        | HWThread 0 |
++----------------------+------------+
+|  Runtime (RDTSC) [s] |     2.5967 |
+| Runtime unhalted [s] |     1.1921 |
+|      Clock [MHz]     |  4783.0755 |
+|          CPI         |     0.2429 |
+|      Energy [J]      |    42.9003 |
+|       Power [W]      |    16.5211 |
++----------------------+------------+
+

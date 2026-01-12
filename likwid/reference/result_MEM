@@ -1,0 +1,44 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.051 seconds)     Computing time step 100/500 (ETA: 0.932708 seconds)     Computing time step 150/500 (ETA: 0.81568 seconds)     Computing time step 200/500 (ETA: 0.698967 seconds)     Computing time step 250/500 (ETA: 0.582752 seconds)     Computing time step 300/500 (ETA: 0.465995 seconds)     Computing time step 350/500 (ETA: 0.349775 seconds)     Computing time step 400/500 (ETA: 0.233132 seconds)     Computing time step 450/500 (ETA: 0.116556 seconds)     
+Done: 1.16633 seconds (107.174 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: MEM
++----------------------+---------+-------------+
+|         Event        | Counter |  HWThread 0 |
++----------------------+---------+-------------+
+|   ACTUAL_CPU_CLOCK   |  FIXC1  |  5607155960 |
+|     MAX_CPU_CLOCK    |  FIXC2  |  5260548375 |
+| RETIRED_INSTRUCTIONS |   PMC0  | 22039983205 |
+|  CPU_CLOCKS_UNHALTED |   PMC1  |  5353671787 |
+|      CAS_CMD_ANY     |  UMC0C0 |      -      |
+|      CAS_CMD_ANY     |  UMC1C0 |      -      |
+|      CAS_CMD_ANY     |  UMC2C0 |      -      |
+|      CAS_CMD_ANY     |  UMC3C0 |      -      |
+|      CAS_CMD_ANY     |  UMC4C0 |      -      |
+|      CAS_CMD_ANY     |  UMC5C0 |      -      |
+|      CAS_CMD_ANY     |  UMC6C0 |      -      |
+|      CAS_CMD_ANY     |  UMC7C0 |      -      |
+|      CAS_CMD_ANY     |  UMC8C0 |      -      |
+|      CAS_CMD_ANY     |  UMC9C0 |      -      |
+|      CAS_CMD_ANY     | UMC10C0 |      -      |
+|      CAS_CMD_ANY     | UMC11C0 |      -      |
++----------------------+---------+-------------+
+
++-----------------------------+------------+
+|            Metric           | HWThread 0 |
++-----------------------------+------------+
+|     Runtime (RDTSC) [s]     |     3.0569 |
+|     Runtime unhalted [s]    |     1.2489 |
+|         Clock [MHz]         |  4785.3466 |
+|             CPI             |     0.2429 |
+| Memory bandwidth [MBytes/s] |          0 |
+| Memory data volume [GBytes] |          0 |
++-----------------------------+------------+
+

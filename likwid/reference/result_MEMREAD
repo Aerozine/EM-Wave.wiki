@@ -1,0 +1,44 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.07455 seconds)     Computing time step 100/500 (ETA: 0.94398 seconds)     Computing time step 150/500 (ETA: 0.822449 seconds)     Computing time step 200/500 (ETA: 0.70348 seconds)     Computing time step 250/500 (ETA: 0.585381 seconds)     Computing time step 300/500 (ETA: 0.468265 seconds)     Computing time step 350/500 (ETA: 0.350882 seconds)     Computing time step 400/500 (ETA: 0.233801 seconds)     Computing time step 450/500 (ETA: 0.11695 seconds)     
+Done: 1.1689 seconds (106.938 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: MEMREAD
++-----------------------------+---------+-------------+
+|            Event            | Counter |  HWThread 0 |
++-----------------------------+---------+-------------+
+|       ACTUAL_CPU_CLOCK      |  FIXC1  |  5624101056 |
+|        MAX_CPU_CLOCK        |  FIXC2  |  5280549840 |
+|     RETIRED_INSTRUCTIONS    |   PMC0  | 22044513213 |
+|     CPU_CLOCKS_UNHALTED     |   PMC1  |  5358451860 |
+|  DRAM_READS_LOCAL_CHANNEL_0 |   DFC0  |    21834557 |
+|  DRAM_READS_LOCAL_CHANNEL_1 |   DFC1  |    21190157 |
+|  DRAM_READS_LOCAL_CHANNEL_2 |   DFC2  |           0 |
+|  DRAM_READS_LOCAL_CHANNEL_3 |   DFC3  |           0 |
+|  DRAM_READS_LOCAL_CHANNEL_4 |   DFC4  |           0 |
+|  DRAM_READS_LOCAL_CHANNEL_5 |   DFC5  |           0 |
+|  DRAM_READS_LOCAL_CHANNEL_6 |   DFC6  |           0 |
+|  DRAM_READS_LOCAL_CHANNEL_7 |   DFC7  |           0 |
+|  DRAM_READS_LOCAL_CHANNEL_8 |   DFC8  |           0 |
+|  DRAM_READS_LOCAL_CHANNEL_9 |   DFC9  |     2749719 |
+| DRAM_READS_LOCAL_CHANNEL_10 |  DFC10  |       31431 |
+| DRAM_READS_LOCAL_CHANNEL_11 |  DFC11  |           0 |
++-----------------------------+---------+-------------+
+
++----------------------------------+------------+
+|              Metric              | HWThread 0 |
++----------------------------------+------------+
+|        Runtime (RDTSC) [s]       |     2.7320 |
+|       Runtime unhalted [s]       |     1.2522 |
+|            Clock [MHz]           |  4783.6660 |
+|                CPI               |     0.2431 |
+| Memory read bandwidth [MBytes/s] |  1073.0492 |
+| Memory read data volume [GBytes] |     2.9316 |
++----------------------------------+------------+
+

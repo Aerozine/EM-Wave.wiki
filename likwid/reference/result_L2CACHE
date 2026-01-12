@@ -1,0 +1,36 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.03441 seconds)     Computing time step 100/500 (ETA: 0.918752 seconds)     Computing time step 150/500 (ETA: 0.803644 seconds)     Computing time step 200/500 (ETA: 0.688852 seconds)     Computing time step 250/500 (ETA: 0.574024 seconds)     Computing time step 300/500 (ETA: 0.459191 seconds)     Computing time step 350/500 (ETA: 0.340298 seconds)     Computing time step 400/500 (ETA: 0.22345 seconds)     Computing time step 450/500 (ETA: 0.110383 seconds)     
+Done: 1.09312 seconds (114.351 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: L2CACHE
++--------------------------------+---------+-------------+
+|              Event             | Counter |  HWThread 0 |
++--------------------------------+---------+-------------+
+|  REQUESTS_TO_L2_GRP1_ALL_NO_PF |   PMC0  |   111989722 |
+|         L2_PF_HIT_IN_L2        |   PMC1  |   144713653 |
+|         L2_PF_HIT_IN_L3        |   PMC2  |   109263815 |
+|        L2_PF_MISS_IN_L3        |   PMC3  |       46699 |
+| CORE_TO_L2_CACHE_REQUESTS_HITS |   PMC4  |   111607443 |
+|      RETIRED_INSTRUCTIONS      |   PMC5  | 22039768502 |
++--------------------------------+---------+-------------+
+
++----------------------+--------------+
+|        Metric        |  HWThread 0  |
++----------------------+--------------+
+|  Runtime (RDTSC) [s] |       1.0948 |
+| Runtime unhalted [s] | 2.226451e-10 |
+|    L2 request rate   |       0.0166 |
+|     L2 miss rate     |       0.0050 |
+|     L2 miss ratio    |       0.2997 |
+|      L2 accesses     |    366013889 |
+|        L2 hits       |    256321096 |
+|       L2 misses      |    109692793 |
++----------------------+--------------+
+

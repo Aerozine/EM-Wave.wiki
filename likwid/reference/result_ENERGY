@@ -1,0 +1,36 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.04813 seconds)     Computing time step 100/500 (ETA: 0.93078 seconds)     Computing time step 150/500 (ETA: 0.814609 seconds)     Computing time step 200/500 (ETA: 0.69847 seconds)     Computing time step 250/500 (ETA: 0.583476 seconds)     Computing time step 300/500 (ETA: 0.466518 seconds)     Computing time step 350/500 (ETA: 0.349797 seconds)     Computing time step 400/500 (ETA: 0.233149 seconds)     Computing time step 450/500 (ETA: 0.116561 seconds)     
+Done: 1.16556 seconds (107.244 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: ENERGY
++----------------------+---------+-------------+
+|         Event        | Counter |  HWThread 0 |
++----------------------+---------+-------------+
+|   ACTUAL_CPU_CLOCK   |  FIXC1  |  5613285905 |
+|     MAX_CPU_CLOCK    |  FIXC2  |  5267753370 |
+| RETIRED_INSTRUCTIONS |   PMC0  | 22041691725 |
+|  CPU_CLOCKS_UNHALTED |   PMC1  |  5347904455 |
+|   RAPL_CORE_ENERGY   |   PWR0  |      6.6759 |
+|    RAPL_PKG_ENERGY   |   PWR1  |     51.9227 |
++----------------------+---------+-------------+
+
++----------------------+------------+
+|        Metric        | HWThread 0 |
++----------------------+------------+
+|  Runtime (RDTSC) [s] |     3.2047 |
+| Runtime unhalted [s] |     1.2498 |
+|      Clock [MHz]     |  4786.0630 |
+|          CPI         |     0.2426 |
+|    Energy Core [J]   |     6.6759 |
+|    Power Core [W]    |     2.0832 |
+|    Energy PKG [J]    |    51.9227 |
+|     Power PKG [W]    |    16.2021 |
++----------------------+------------+
+

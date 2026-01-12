@@ -1,0 +1,36 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.05137 seconds)     Computing time step 100/500 (ETA: 0.932476 seconds)     Computing time step 150/500 (ETA: 0.815983 seconds)     Computing time step 200/500 (ETA: 0.699104 seconds)     Computing time step 250/500 (ETA: 0.584043 seconds)     Computing time step 300/500 (ETA: 0.467175 seconds)     Computing time step 350/500 (ETA: 0.35037 seconds)     Computing time step 400/500 (ETA: 0.23358 seconds)     Computing time step 450/500 (ETA: 0.116757 seconds)     
+Done: 1.1668 seconds (107.131 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: BRANCH
++---------------------------+---------+-------------+
+|           Event           | Counter |  HWThread 0 |
++---------------------------+---------+-------------+
+|      ACTUAL_CPU_CLOCK     |  FIXC1  |  5612181474 |
+|       MAX_CPU_CLOCK       |  FIXC2  |  5262265350 |
+|    RETIRED_INSTRUCTIONS   |   PMC0  | 22039578890 |
+|    CPU_CLOCKS_UNHALTED    |   PMC1  |  5357481330 |
+|    RETIRED_BRANCH_INSTR   |   PMC2  |   376431286 |
+| RETIRED_MISP_BRANCH_INSTR |   PMC3  |      772773 |
++---------------------------+---------+-------------+
+
++----------------------------+--------------+
+|           Metric           |  HWThread 0  |
++----------------------------+--------------+
+|     Runtime (RDTSC) [s]    |       2.7399 |
+|    Runtime unhalted [s]    |       1.2495 |
+|         Clock [MHz]        |    4790.1009 |
+|             CPI            |       0.2431 |
+|         Branch rate        |       0.0171 |
+|  Branch misprediction rate | 3.506297e-05 |
+| Branch misprediction ratio |       0.0021 |
+|   Instructions per branch  |      58.5487 |
++----------------------------+--------------+
+

@@ -1,0 +1,44 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.05071 seconds)     Computing time step 100/500 (ETA: 0.932728 seconds)     Computing time step 150/500 (ETA: 0.814984 seconds)     Computing time step 200/500 (ETA: 0.698251 seconds)     Computing time step 250/500 (ETA: 0.582411 seconds)     Computing time step 300/500 (ETA: 0.465694 seconds)     Computing time step 350/500 (ETA: 0.349232 seconds)     Computing time step 400/500 (ETA: 0.232835 seconds)     Computing time step 450/500 (ETA: 0.116386 seconds)     
+Done: 1.15605 seconds (108.127 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: TLB
++-------------------------------+---------+-------------+
+|             Event             | Counter |  HWThread 0 |
++-------------------------------+---------+-------------+
+|        ACTUAL_CPU_CLOCK       |  FIXC1  |  5606809575 |
+|         MAX_CPU_CLOCK         |  FIXC2  |  5222154915 |
+|      RETIRED_INSTRUCTIONS     |   PMC0  | 22039911698 |
+|      DATA_CACHE_ACCESSES      |   PMC1  |  8630729608 |
+|    L1_DTLB_MISS_ANY_L2_HIT    |   PMC2  |     1716720 |
+|    L1_DTLB_MISS_ANY_L2_MISS   |   PMC3  |       18325 |
+|    L1_ITLB_MISS_L2_ITLB_HIT   |   PMC4  |        4320 |
+| L1_ITLB_MISS_L2_ITLB_MISS_ANY |   PMC5  |        2535 |
++-------------------------------+---------+-------------+
+
++----------------------+--------------+
+|        Metric        |  HWThread 0  |
++----------------------+--------------+
+|  Runtime (RDTSC) [s] |       2.6962 |
+| Runtime unhalted [s] |       1.2483 |
+|      Clock [MHz]     |    4822.2855 |
+|          CPI         |       0.2544 |
+|   L1 DTLB miss rate  |       0.0001 |
+|  L1 DTLB miss ratio  |       0.0002 |
+| L2 DTLB request rate |       0.0001 |
+|   L2 DTLB miss rate  | 8.314462e-07 |
+|  L2 DTLB miss ratio  |       0.0106 |
+|   L1 ITLB miss rate  | 3.110267e-07 |
+|  L1 ITLB miss ratio  | 7.942550e-07 |
+| L2 ITLB request rate | 3.110267e-07 |
+|   L2 ITLB miss rate  | 1.150186e-07 |
+|  L2 ITLB miss ratio  |       0.3698 |
++----------------------+--------------+
+

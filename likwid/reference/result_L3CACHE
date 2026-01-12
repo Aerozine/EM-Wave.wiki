@@ -1,0 +1,31 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.04958 seconds)     Computing time step 100/500 (ETA: 0.932536 seconds)     Computing time step 150/500 (ETA: 0.816314 seconds)     Computing time step 200/500 (ETA: 0.699237 seconds)     Computing time step 250/500 (ETA: 0.583787 seconds)     Computing time step 300/500 (ETA: 0.466823 seconds)     Computing time step 350/500 (ETA: 0.349982 seconds)     Computing time step 400/500 (ETA: 0.233325 seconds)     Computing time step 450/500 (ETA: 0.116812 seconds)     
+Done: 1.1678 seconds (107.039 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: L3CACHE
++---------------------------+---------+-------------+
+|           Event           | Counter |  HWThread 0 |
++---------------------------+---------+-------------+
+|    RETIRED_INSTRUCTIONS   |   PMC0  | 22047198681 |
+|    CPU_CLOCKS_UNHALTED    |   PMC1  |  5363135179 |
+| L3_LOOKUP_STATE_ALL_TYPES |  CPMC0  |   139543747 |
+|    L3_LOOKUP_STATE_MISS   |  CPMC1  |    14259098 |
++---------------------------+---------+-------------+
+
++---------------------+------------+
+|        Metric       | HWThread 0 |
++---------------------+------------+
+| Runtime (RDTSC) [s] |     2.8855 |
+|         CPI         |          0 |
+|   L3 request rate   |     0.0063 |
+|     L3 miss rate    |     0.0006 |
+|    L3 miss ratio    |     0.1022 |
++---------------------+------------+
+

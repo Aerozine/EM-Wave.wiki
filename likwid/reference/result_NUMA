@@ -1,0 +1,38 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.04949 seconds)     Computing time step 100/500 (ETA: 0.933024 seconds)     Computing time step 150/500 (ETA: 0.818281 seconds)     Computing time step 200/500 (ETA: 0.700666 seconds)     Computing time step 250/500 (ETA: 0.583715 seconds)     Computing time step 300/500 (ETA: 0.466823 seconds)     Computing time step 350/500 (ETA: 0.349298 seconds)     Computing time step 400/500 (ETA: 0.232237 seconds)     Computing time step 450/500 (ETA: 0.116158 seconds)     
+Done: 1.16224 seconds (107.551 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: NUMA
++-------------------------------------+---------+------------+
+|                Event                | Counter | HWThread 0 |
++-------------------------------------+---------+------------+
+|           ACTUAL_CPU_CLOCK          |  FIXC1  | 5659209100 |
+|            MAX_CPU_CLOCK            |  FIXC2  | 5287443075 |
+|    ANY_DATA_CACHE_FILLS_LOCAL_ALL   |   PMC0  |  112090450 |
+|   ANY_DATA_CACHE_FILLS_REMOTE_ALL   |   PMC1  |          0 |
+|  HWPREF_DATA_CACHE_FILLS_LOCAL_ALL  |   PMC2  |  109237130 |
+| HWPREF_DATA_CACHE_FILLS_REMOTE_DRAM |   PMC3  |          0 |
++-------------------------------------+---------+------------+
+
++-----------------------------+------------+
+|            Metric           | HWThread 0 |
++-----------------------------+------------+
+|     Runtime (RDTSC) [s]     |     2.2310 |
+|     Runtime unhalted [s]    |     1.2600 |
+|         Clock [MHz]         |  4807.2554 |
+|             CPI             |          0 |
+|  Local bandwidth [MBytes/s] |  6349.1130 |
+|  Local data volume [GBytes] |    14.1650 |
+| Remote bandwidth [MBytes/s] |          0 |
+| Remote data volume [GBytes] |          0 |
+|  Total bandwidth [MBytes/s] |  6349.1130 |
+|  Total data volume [GBytes] |    14.1650 |
++-----------------------------+------------+
+

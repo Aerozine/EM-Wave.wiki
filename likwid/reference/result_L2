@@ -1,0 +1,36 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.0498 seconds)     Computing time step 100/500 (ETA: 0.932468 seconds)     Computing time step 150/500 (ETA: 0.815143 seconds)     Computing time step 200/500 (ETA: 0.698396 seconds)     Computing time step 250/500 (ETA: 0.582143 seconds)     Computing time step 300/500 (ETA: 0.465329 seconds)     Computing time step 350/500 (ETA: 0.348973 seconds)     Computing time step 400/500 (ETA: 0.232697 seconds)     Computing time step 450/500 (ETA: 0.116337 seconds)     
+Done: 1.16412 seconds (107.377 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: L2
++-------------------------------+---------+-------------+
+|             Event             | Counter |  HWThread 0 |
++-------------------------------+---------+-------------+
+|        ACTUAL_CPU_CLOCK       |  FIXC1  |  5615689909 |
+|         MAX_CPU_CLOCK         |  FIXC2  |  5265574695 |
+|      RETIRED_INSTRUCTIONS     |   PMC0  | 22042163210 |
+|      CPU_CLOCKS_UNHALTED      |   PMC1  |  5354306076 |
+| REQUESTS_TO_L2_GRP1_ALL_NO_PF |   PMC2  |   112165924 |
+|        L2_PF_HIT_IN_L2        |   PMC3  |   146583166 |
++-------------------------------+---------+-------------+
+
++-------------------------------+------------+
+|             Metric            | HWThread 0 |
++-------------------------------+------------+
+|      Runtime (RDTSC) [s]      |     2.8255 |
+|      Runtime unhalted [s]     |     1.2506 |
+|          Clock [MHz]          |  4788.8103 |
+|              CPI              |     0.2429 |
+|    L2 bandwidth [MBytes/s]    |  2540.6162 |
+|    L2 data volume [GBytes]    |     7.1786 |
+| Prefetch bandwidth [MBytes/s] |  3320.1845 |
+| Prefetch data volume [GBytes] |     9.3813 |
++-------------------------------+------------+
+

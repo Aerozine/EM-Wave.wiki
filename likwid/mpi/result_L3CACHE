@@ -1,0 +1,69 @@
+Solving problem 1:
+ - space 3.125m x 3.125m (dx=0.00625, dy=0.00625; nx=500, ny=500)
+ - time 3.68285e-09s (dt=7.3657e-12, nt=500)
+Computing time step 50/500 (ETA: 0.029466 seconds)     Computing time step 100/500 (ETA: 0.028144 seconds)     Computing time step 150/500 (ETA: 0.0347457 seconds)     Computing time step 200/500 (ETA: 0.189884 seconds)     Computing time step 250/500 (ETA: 0.134526 seconds)     Computing time step 300/500 (ETA: 0.125515 seconds)     Computing time step 350/500 (ETA: 0.0949813 seconds)     Computing time step 400/500 (ETA: 0.0599282 seconds)     Computing time step 450/500 (ETA: 0.0271924 seconds)     
+
+
+
+
+
+
+
+Performance : 
+	- Time : 0.251384
+	- MUpdates/s : 497.247
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Group: 1
++---------------------------+---------+------------+------------+------------+------------+------------+------------+------------+------------+
+|           Event           | Counter | pop-os:0:0 | pop-os:1:1 | pop-os:2:2 | pop-os:3:3 | pop-os:4:4 | pop-os:5:5 | pop-os:6:6 | pop-os:7:7 |
++---------------------------+---------+------------+------------+------------+------------+------------+------------+------------+------------+
+|    RETIRED_INSTRUCTIONS   |   PMC0  | 4831677594 | 5920088394 | 6091810912 | 7098897378 | 3907624549 | 5272868420 | 5227499367 | 2352145706 |
+|    CPU_CLOCKS_UNHALTED    |   PMC1  | 1211347696 | 1470908206 | 1466873247 | 1703354420 |  962946082 | 1269678218 | 1299050187 |  615300729 |
+| L3_LOOKUP_STATE_ALL_TYPES |  CPMC0  |          0 |          0 |          0 |          0 |          0 |          0 |          0 |          0 |
+|    L3_LOOKUP_STATE_MISS   |  CPMC1  |          0 |          0 |          0 |          0 |          0 |          0 |          0 |          0 |
++---------------------------+---------+------------+------------+------------+------------+------------+------------+------------+------------+
+
++--------------------------------+---------+-------------+------------+------------+--------------+
+|              Event             | Counter |     Sum     |     Min    |     Max    |      Avg     |
++--------------------------------+---------+-------------+------------+------------+--------------+
+|    RETIRED_INSTRUCTIONS STAT   |   PMC0  | 40702612320 | 2352145706 | 7098897378 |   5087826540 |
+|    CPU_CLOCKS_UNHALTED STAT    |   PMC1  |  9999458785 |  615300729 | 1703354420 | 1.249932e+09 |
+| L3_LOOKUP_STATE_ALL_TYPES STAT |  CPMC0  |           0 |          0 |          0 |            0 |
+|    L3_LOOKUP_STATE_MISS STAT   |  CPMC1  |           0 |          0 |          0 |            0 |
++--------------------------------+---------+-------------+------------+------------+--------------+
+
++---------------------+------------+------------+------------+------------+------------+------------+------------+------------+
+|        Metric       | pop-os:0:0 | pop-os:1:1 | pop-os:2:2 | pop-os:3:3 | pop-os:4:4 | pop-os:5:5 | pop-os:6:6 | pop-os:7:7 |
++---------------------+------------+------------+------------+------------+------------+------------+------------+------------+
+| Runtime (RDTSC) [s] |     2.1287 |     2.0921 |     2.0998 |     2.0966 |     2.0956 |     2.0941 |     2.0973 |     2.0910 |
+|         CPI         |     nan    |     nan    |     nan    |     nan    |     nan    |     nan    |     nan    |     nan    |
+|   L3 request rate   |          0 |          0 |          0 |          0 |          0 |          0 |          0 |          0 |
+|     L3 miss rate    |          0 |          0 |          0 |          0 |          0 |          0 |          0 |          0 |
+|    L3 miss ratio    |          0 |          0 |          0 |          0 |          0 |          0 |          0 |          0 |
++---------------------+------------+------------+------------+------------+------------+------------+------------+------------+
+
++--------------------------+---------+--------+--------+--------+---------+---------+---------+
+|          Metric          |   Sum   |   Min  |   Max  |   Avg  | %ile 25 | %ile 50 | %ile 75 |
++--------------------------+---------+--------+--------+--------+---------+---------+---------+
+| Runtime (RDTSC) [s] STAT | 16.7952 | 2.0910 | 2.1287 | 2.0994 |  2.0921 |  2.0956 |  2.0973 |
+|         CPI STAT         |       0 |   inf  |      0 |      0 |       0 |       0 |       0 |
+|   L3 request rate STAT   |       0 |      0 |      0 |      0 |       0 |       0 |       0 |
+|     L3 miss rate STAT    |       0 |      0 |      0 |      0 |       0 |       0 |       0 |
+|    L3 miss ratio STAT    |       0 |      0 |      0 |      0 |       0 |       0 |       0 |
++--------------------------+---------+--------+--------+--------+---------+---------+---------+
+

@@ -1,0 +1,51 @@
+Solving problem 1:
+ - space 3.125m x 3.125m (dx=0.00625, dy=0.00625; nx=500, ny=500)
+ - time 3.68285e-09s (dt=7.3657e-12, nt=500)
+Computing time step 50/500 (ETA: 0.03969 seconds)     Computing time step 100/500 (ETA: 0.03504 seconds)     Computing time step 150/500 (ETA: 0.0688777 seconds)     Computing time step 200/500 (ETA: 0.0506805 seconds)     Computing time step 250/500 (ETA: 0.038456 seconds)     Computing time step 300/500 (ETA: 0.02848 seconds)     Computing time step 350/500 (ETA: 0.0238311 seconds)     Computing time step 400/500 (ETA: 0.0149532 seconds)     Computing time step 450/500 (ETA: 0.00753378 seconds)     
+
+Performance : 
+	- Time : 0.082345
+	- MUpdates/s : 1518
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Not all formula entries can be substituted with measured values
+Current formula: FIXC1/FIXC0
+Group: 1
++---------------------------+---------+------------+------------+
+|           Event           | Counter | pop-os:0:0 | pop-os:1:1 |
++---------------------------+---------+------------+------------+
+|    RETIRED_INSTRUCTIONS   |   PMC0  | 1042461801 | 7127896158 |
+|    CPU_CLOCKS_UNHALTED    |   PMC1  |  381695503 | 1917624785 |
+| L3_LOOKUP_STATE_ALL_TYPES |  CPMC0  |          0 |          0 |
+|    L3_LOOKUP_STATE_MISS   |  CPMC1  |          0 |          0 |
++---------------------------+---------+------------+------------+
+
++--------------------------------+---------+------------+------------+------------+--------------+
+|              Event             | Counter |     Sum    |     Min    |     Max    |      Avg     |
++--------------------------------+---------+------------+------------+------------+--------------+
+|    RETIRED_INSTRUCTIONS STAT   |   PMC0  | 8170357959 | 1042461801 | 7127896158 | 4.085179e+09 |
+|    CPU_CLOCKS_UNHALTED STAT    |   PMC1  | 2299320288 |  381695503 | 1917624785 |   1149660144 |
+| L3_LOOKUP_STATE_ALL_TYPES STAT |  CPMC0  |          0 |          0 |          0 |            0 |
+|    L3_LOOKUP_STATE_MISS STAT   |  CPMC1  |          0 |          0 |          0 |            0 |
++--------------------------------+---------+------------+------------+------------+--------------+
+
++---------------------+------------+------------+
+|        Metric       | pop-os:0:0 | pop-os:1:1 |
++---------------------+------------+------------+
+| Runtime (RDTSC) [s] |     1.7658 |     1.7400 |
+|         CPI         |     nan    |     nan    |
+|   L3 request rate   |          0 |          0 |
+|     L3 miss rate    |          0 |          0 |
+|    L3 miss ratio    |          0 |          0 |
++---------------------+------------+------------+
+
++--------------------------+--------+--------+--------+--------+---------+---------+---------+
+|          Metric          |   Sum  |   Min  |   Max  |   Avg  | %ile 25 | %ile 50 | %ile 75 |
++--------------------------+--------+--------+--------+--------+---------+---------+---------+
+| Runtime (RDTSC) [s] STAT | 3.5058 | 1.7400 | 1.7658 | 1.7529 |  1.7400 |  1.7400 |  1.7658 |
+|         CPI STAT         |      0 |   inf  |      0 |      0 |       0 |       0 |       0 |
+|   L3 request rate STAT   |      0 |      0 |      0 |      0 |       0 |       0 |       0 |
+|     L3 miss rate STAT    |      0 |      0 |      0 |      0 |       0 |       0 |       0 |
+|    L3 miss ratio STAT    |      0 |      0 |      0 |      0 |       0 |       0 |       0 |
++--------------------------+--------+--------+--------+--------+---------+---------+---------+
+

@@ -1,0 +1,35 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.05051 seconds)     Computing time step 100/500 (ETA: 0.933872 seconds)     Computing time step 150/500 (ETA: 0.816858 seconds)     Computing time step 200/500 (ETA: 0.700283 seconds)     Computing time step 250/500 (ETA: 0.578799 seconds)     Computing time step 300/500 (ETA: 0.456754 seconds)     Computing time step 350/500 (ETA: 0.340192 seconds)     Computing time step 400/500 (ETA: 0.227815 seconds)     Computing time step 450/500 (ETA: 0.114304 seconds)     
+Done: 1.14594 seconds (109.081 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: ICACHE
++-----------------------+---------+-------------+
+|         Event         | Counter |  HWThread 0 |
++-----------------------+---------+-------------+
+|    ACTUAL_CPU_CLOCK   |  FIXC1  |  5808654661 |
+|     MAX_CPU_CLOCK     |  FIXC2  |  5342122395 |
+|  RETIRED_INSTRUCTIONS |   PMC0  | 22283164553 |
+|       IC_TAG_ANY      |   PMC1  |     8981980 |
+|   ICACHE_L2_REFILLS   |   PMC2  |     1637261 |
+| ICACHE_SYSTEM_REFILLS |   PMC3  |      831072 |
++-----------------------+---------+-------------+
+
++----------------------+------------+
+|        Metric        | HWThread 0 |
++----------------------+------------+
+|  Runtime (RDTSC) [s] |     2.8635 |
+| Runtime unhalted [s] |     1.2933 |
+|      Clock [MHz]     |  4883.6988 |
+|          CPI         |     0.2607 |
+|   L1I request rate   |     0.0004 |
+|     L1I miss rate    |     0.0001 |
+|    L1I miss ratio    |     0.2748 |
++----------------------+------------+
+

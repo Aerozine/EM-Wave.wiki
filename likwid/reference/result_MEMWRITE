@@ -1,0 +1,44 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.0498 seconds)     Computing time step 100/500 (ETA: 0.932448 seconds)     Computing time step 150/500 (ETA: 0.815789 seconds)     Computing time step 200/500 (ETA: 0.699276 seconds)     Computing time step 250/500 (ETA: 0.582924 seconds)     Computing time step 300/500 (ETA: 0.466941 seconds)     Computing time step 350/500 (ETA: 0.350047 seconds)     Computing time step 400/500 (ETA: 0.233391 seconds)     Computing time step 450/500 (ETA: 0.116688 seconds)     
+Done: 1.16814 seconds (107.008 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: MEMWRITE
++------------------------------+---------+-------------+
+|             Event            | Counter |  HWThread 0 |
++------------------------------+---------+-------------+
+|       ACTUAL_CPU_CLOCK       |  FIXC1  |  5669210315 |
+|         MAX_CPU_CLOCK        |  FIXC2  |  5330171745 |
+|     RETIRED_INSTRUCTIONS     |   PMC0  | 22098131479 |
+|      CPU_CLOCKS_UNHALTED     |   PMC1  |  5374065164 |
+|  DRAM_WRITES_LOCAL_CHANNEL_0 |   DFC0  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_1 |   DFC1  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_2 |   DFC2  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_3 |   DFC3  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_4 |   DFC4  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_5 |   DFC5  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_6 |   DFC6  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_7 |   DFC7  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_8 |   DFC8  |           0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_9 |   DFC9  |        1282 |
+| DRAM_WRITES_LOCAL_CHANNEL_10 |  DFC10  |           0 |
+| DRAM_WRITES_LOCAL_CHANNEL_11 |  DFC11  |           0 |
++------------------------------+---------+-------------+
+
++-----------------------------------+------------+
+|               Metric              | HWThread 0 |
++-----------------------------------+------------+
+|        Runtime (RDTSC) [s]        |     3.2335 |
+|        Runtime unhalted [s]       |     1.2631 |
+|            Clock [MHz]            |  4773.9281 |
+|                CPI                |     0.2432 |
+| Memory write bandwidth [MBytes/s] |     0.0254 |
+| Memory write data volume [GBytes] |     0.0001 |
++-----------------------------------+------------+
+

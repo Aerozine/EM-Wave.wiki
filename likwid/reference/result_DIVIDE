@@ -1,0 +1,34 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.05029 seconds)     Computing time step 100/500 (ETA: 0.932152 seconds)     Computing time step 150/500 (ETA: 0.816438 seconds)     Computing time step 200/500 (ETA: 0.700014 seconds)     Computing time step 250/500 (ETA: 0.584665 seconds)     Computing time step 300/500 (ETA: 0.467444 seconds)     Computing time step 350/500 (ETA: 0.350429 seconds)     Computing time step 400/500 (ETA: 0.233548 seconds)     Computing time step 450/500 (ETA: 0.116745 seconds)     
+Done: 1.16629 seconds (107.178 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: DIVIDE
++----------------------+---------+-------------+
+|         Event        | Counter |  HWThread 0 |
++----------------------+---------+-------------+
+|   ACTUAL_CPU_CLOCK   |  FIXC1  |  5631230035 |
+|     MAX_CPU_CLOCK    |  FIXC2  |  5281280595 |
+| RETIRED_INSTRUCTIONS |   PMC0  | 22046201169 |
+|  CPU_CLOCKS_UNHALTED |   PMC1  |  5363132629 |
+|     DIV_OP_COUNT     |   PMC2  |        2176 |
+|    DIV_BUSY_CYCLES   |   PMC3  |       15775 |
++----------------------+---------+-------------+
+
++---------------------------------+------------+
+|              Metric             | HWThread 0 |
++---------------------------------+------------+
+|       Runtime (RDTSC) [s]       |     2.7576 |
+|       Runtime unhalted [s]      |     1.2540 |
+|           Clock [MHz]           |  4788.1866 |
+|               CPI               |     0.2433 |
+|       Number of divide ops      |       2176 |
+| Avg. divide unit usage duration |     7.2495 |
++---------------------------------+------------+
+

@@ -1,0 +1,61 @@
+Solving problem 1:
+ - space 3.125m x 3.125m (dx=0.00625, dy=0.00625; nx=500, ny=500)
+ - time 3.68285e-09s (dt=7.3657e-12, nt=500)
+Computing time step 50/500 (ETA: 0.036918 seconds)     Computing time step 100/500 (ETA: 0.033256 seconds)     Computing time step 150/500 (ETA: 0.07182 seconds)     Computing time step 200/500 (ETA: 0.0521775 seconds)     Computing time step 250/500 (ETA: 0.039006 seconds)     Computing time step 300/500 (ETA: 0.0668113 seconds)     Computing time step 350/500 (ETA: 0.0471047 seconds)     Computing time step 400/500 (ETA: 0.0284742 seconds)     Computing time step 450/500 (ETA: 0.0139604 seconds)     
+
+Performance : 
+	- Time : 0.129729
+	- MUpdates/s : 963.547
+Group: 1
++-------------------------------------+---------+------------+------------+
+|                Event                | Counter | pop-os:0:0 | pop-os:1:1 |
++-------------------------------------+---------+------------+------------+
+|           ACTUAL_CPU_CLOCK          |  FIXC1  | 1064493788 | 1116171891 |
+|            MAX_CPU_CLOCK            |  FIXC2  | 1008822015 | 1069617555 |
+|    ANY_DATA_CACHE_FILLS_LOCAL_ALL   |   PMC0  |   28110453 |   26460575 |
+|   ANY_DATA_CACHE_FILLS_REMOTE_ALL   |   PMC1  |          0 |          0 |
+|  HWPREF_DATA_CACHE_FILLS_LOCAL_ALL  |   PMC2  |   15785696 |   15326605 |
+| HWPREF_DATA_CACHE_FILLS_REMOTE_DRAM |   PMC3  |          0 |          0 |
++-------------------------------------+---------+------------+------------+
+
++------------------------------------------+---------+------------+------------+------------+--------------+
+|                   Event                  | Counter |     Sum    |     Min    |     Max    |      Avg     |
++------------------------------------------+---------+------------+------------+------------+--------------+
+|           ACTUAL_CPU_CLOCK STAT          |  FIXC1  | 2180665679 | 1064493788 | 1116171891 | 1.090333e+09 |
+|            MAX_CPU_CLOCK STAT            |  FIXC2  | 2078439570 | 1008822015 | 1069617555 |   1039219785 |
+|    ANY_DATA_CACHE_FILLS_LOCAL_ALL STAT   |   PMC0  |   54571028 |   26460575 |   28110453 |     27285514 |
+|   ANY_DATA_CACHE_FILLS_REMOTE_ALL STAT   |   PMC1  |          0 |          0 |          0 |            0 |
+|  HWPREF_DATA_CACHE_FILLS_LOCAL_ALL STAT  |   PMC2  |   31112301 |   15326605 |   15785696 | 1.555615e+07 |
+| HWPREF_DATA_CACHE_FILLS_REMOTE_DRAM STAT |   PMC3  |          0 |          0 |          0 |            0 |
++------------------------------------------+---------+------------+------------+------------+--------------+
+
++-----------------------------+------------+------------+
+|            Metric           | pop-os:0:0 | pop-os:1:1 |
++-----------------------------+------------+------------+
+|     Runtime (RDTSC) [s]     |     1.3911 |     1.3889 |
+|     Runtime unhalted [s]    |     0.2370 |     0.2485 |
+|         Clock [MHz]         |  4739.3226 |  4686.9386 |
+|             CPI             |          0 |          0 |
+|  Local bandwidth [MBytes/s] |  2019.4759 |  1925.4963 |
+|  Local data volume [GBytes] |     2.8094 |     2.6744 |
+| Remote bandwidth [MBytes/s] |          0 |          0 |
+| Remote data volume [GBytes] |          0 |          0 |
+|  Total bandwidth [MBytes/s] |  2019.4759 |  1925.4963 |
+|  Total data volume [GBytes] |     2.8094 |     2.6744 |
++-----------------------------+------------+------------+
+
++----------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+|              Metric              |    Sum    |    Min    |    Max    |    Avg    |  %ile 25  |  %ile 50  |  %ile 75  |
++----------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+|     Runtime (RDTSC) [s] STAT     |    2.7800 |    1.3889 |    1.3911 |    1.3900 |    1.3889 |    1.3889 |    1.3911 |
+|     Runtime unhalted [s] STAT    |    0.4855 |    0.2370 |    0.2485 |    0.2427 |    0.2370 |    0.2370 |    0.2485 |
+|         Clock [MHz] STAT         | 9426.2612 | 4686.9386 | 4739.3226 | 4713.1306 | 4686.9386 | 4686.9386 | 4739.3226 |
+|             CPI STAT             |         0 |         0 |         0 |         0 |         0 |         0 |         0 |
+|  Local bandwidth [MBytes/s] STAT | 3944.9722 | 1925.4963 | 2019.4759 | 1972.4861 | 1925.4963 | 1925.4963 | 2019.4759 |
+|  Local data volume [GBytes] STAT |    5.4838 |    2.6744 |    2.8094 |    2.7419 |    2.6744 |    2.6744 |    2.8094 |
+| Remote bandwidth [MBytes/s] STAT |         0 |         0 |         0 |         0 |         0 |         0 |         0 |
+| Remote data volume [GBytes] STAT |         0 |         0 |         0 |         0 |         0 |         0 |         0 |
+|  Total bandwidth [MBytes/s] STAT | 3944.9722 | 1925.4963 | 2019.4759 | 1972.4861 | 1925.4963 | 1925.4963 | 2019.4759 |
+|  Total data volume [GBytes] STAT |    5.4838 |    2.6744 |    2.8094 |    2.7419 |    2.6744 |    2.6744 |    2.8094 |
++----------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+

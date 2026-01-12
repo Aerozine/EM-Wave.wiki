@@ -1,0 +1,37 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.05581 seconds)     Computing time step 100/500 (ETA: 0.936896 seconds)     Computing time step 150/500 (ETA: 0.81966 seconds)     Computing time step 200/500 (ETA: 0.701959 seconds)     Computing time step 250/500 (ETA: 0.58555 seconds)     Computing time step 300/500 (ETA: 0.467857 seconds)     Computing time step 350/500 (ETA: 0.350583 seconds)     Computing time step 400/500 (ETA: 0.233576 seconds)     Computing time step 450/500 (ETA: 0.116548 seconds)     
+Done: 1.16789 seconds (107.031 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: CACHE
++--------------------------+---------+-------------+
+|           Event          | Counter |  HWThread 0 |
++--------------------------+---------+-------------+
+|     ACTUAL_CPU_CLOCK     |  FIXC1  |  5783431981 |
+|       MAX_CPU_CLOCK      |  FIXC2  |  5431050450 |
+|   RETIRED_INSTRUCTIONS   |   PMC0  | 22174713838 |
+|    CPU_CLOCKS_UNHALTED   |   PMC1  |  5451126287 |
+|    DATA_CACHE_ACCESSES   |   PMC2  |  8677198306 |
+| ANY_DATA_CACHE_FILLS_ALL |   PMC3  |   115003013 |
++--------------------------+---------+-------------+
+
++-------------------------+------------+
+|          Metric         | HWThread 0 |
++-------------------------+------------+
+|   Runtime (RDTSC) [s]   |     3.2949 |
+|   Runtime unhalted [s]  |     1.2877 |
+|       Clock [MHz]       |  4782.8800 |
+|           CPI           |     0.2458 |
+|   data cache requests   | 8677198306 |
+| data cache request rate |     0.3913 |
+|    data cache misses    |  115003013 |
+|   data cache miss rate  |     0.0052 |
+|  data cache miss ratio  |     0.0133 |
++-------------------------+------------+
+

@@ -1,0 +1,73 @@
+Solving problem 1:
+ - space 3.125m x 3.125m (dx=0.00625, dy=0.00625; nx=500, ny=500)
+ - time 3.68285e-09s (dt=7.3657e-12, nt=500)
+Computing time step 50/500 (ETA: 0.038133 seconds)     Computing time step 100/500 (ETA: 0.033616 seconds)     Computing time step 150/500 (ETA: 0.028854 seconds)     Computing time step 200/500 (ETA: 0.024927 seconds)     Computing time step 250/500 (ETA: 0.268961 seconds)     Computing time step 300/500 (ETA: 0.182071 seconds)     Computing time step 350/500 (ETA: 0.120759 seconds)     Computing time step 400/500 (ETA: 0.0714515 seconds)     Computing time step 450/500 (ETA: 0.0336174 seconds)     
+
+Performance : 
+	- Time : 0.307331
+	- MUpdates/s : 406.728
+Group: 1
++------------------------------+---------+------------+------------+
+|             Event            | Counter | pop-os:0:0 | pop-os:1:1 |
++------------------------------+---------+------------+------------+
+|       ACTUAL_CPU_CLOCK       |  FIXC1  | 1802951858 | 1184111295 |
+|         MAX_CPU_CLOCK        |  FIXC2  | 1705579020 | 1137857265 |
+|     RETIRED_INSTRUCTIONS     |   PMC0  | 5307508596 | 2835804361 |
+|      CPU_CLOCKS_UNHALTED     |   PMC1  | 1452494920 |  826002725 |
+|  DRAM_WRITES_LOCAL_CHANNEL_0 |   DFC0  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_1 |   DFC1  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_2 |   DFC2  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_3 |   DFC3  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_4 |   DFC4  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_5 |   DFC5  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_6 |   DFC6  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_7 |   DFC7  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_8 |   DFC8  |          0 |          0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_9 |   DFC9  |       5951 |          0 |
+| DRAM_WRITES_LOCAL_CHANNEL_10 |  DFC10  |          0 |          0 |
+| DRAM_WRITES_LOCAL_CHANNEL_11 |  DFC11  |          0 |          0 |
++------------------------------+---------+------------+------------+
+
++-----------------------------------+---------+------------+------------+------------+--------------+
+|               Event               | Counter |     Sum    |     Min    |     Max    |      Avg     |
++-----------------------------------+---------+------------+------------+------------+--------------+
+|       ACTUAL_CPU_CLOCK STAT       |  FIXC1  | 2987063153 | 1184111295 | 1802951858 | 1.493532e+09 |
+|         MAX_CPU_CLOCK STAT        |  FIXC2  | 2843436285 | 1137857265 | 1705579020 | 1.421718e+09 |
+|     RETIRED_INSTRUCTIONS STAT     |   PMC0  | 8143312957 | 2835804361 | 5307508596 | 4.071656e+09 |
+|      CPU_CLOCKS_UNHALTED STAT     |   PMC1  | 2278497645 |  826002725 | 1452494920 | 1.139249e+09 |
+|  DRAM_WRITES_LOCAL_CHANNEL_0 STAT |   DFC0  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_1 STAT |   DFC1  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_2 STAT |   DFC2  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_3 STAT |   DFC3  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_4 STAT |   DFC4  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_5 STAT |   DFC5  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_6 STAT |   DFC6  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_7 STAT |   DFC7  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_8 STAT |   DFC8  |          0 |          0 |          0 |            0 |
+|  DRAM_WRITES_LOCAL_CHANNEL_9 STAT |   DFC9  |       5951 |          0 |       5951 |    2975.5000 |
+| DRAM_WRITES_LOCAL_CHANNEL_10 STAT |  DFC10  |          0 |          0 |          0 |            0 |
+| DRAM_WRITES_LOCAL_CHANNEL_11 STAT |  DFC11  |          0 |          0 |          0 |            0 |
++-----------------------------------+---------+------------+------------+------------+--------------+
+
++-----------------------------------+------------+------------+
+|               Metric              | pop-os:0:0 | pop-os:1:1 |
++-----------------------------------+------------+------------+
+|        Runtime (RDTSC) [s]        |     1.7055 |     1.7075 |
+|        Runtime unhalted [s]       |     0.4014 |     0.2637 |
+|            Clock [MHz]            |  4747.8646 |  4672.3975 |
+|                CPI                |     0.2737 |     0.2913 |
+| Memory write bandwidth [MBytes/s] |     0.2233 |          0 |
+| Memory write data volume [GBytes] |     0.0004 |          0 |
++-----------------------------------+------------+------------+
+
++----------------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+|                 Metric                 |    Sum    |    Min    |    Max    |    Avg    |  %ile 25  |  %ile 50  |  %ile 75  |
++----------------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+|        Runtime (RDTSC) [s] STAT        |    3.4130 |    1.7055 |    1.7075 |    1.7065 |    1.7055 |    1.7055 |    1.7075 |
+|        Runtime unhalted [s] STAT       |    0.6651 |    0.2637 |    0.4014 |    0.3326 |    0.2637 |    0.2637 |    0.4014 |
+|            Clock [MHz] STAT            | 9420.2621 | 4672.3975 | 4747.8646 | 4710.1310 | 4672.3975 | 4672.3975 | 4747.8646 |
+|                CPI STAT                |    0.5650 |    0.2737 |    0.2913 |    0.2825 |    0.2737 |    0.2737 |    0.2913 |
+| Memory write bandwidth [MBytes/s] STAT |    0.2233 |         0 |    0.2233 |    0.1116 |         0 |         0 |    0.2233 |
+| Memory write data volume [GBytes] STAT |    0.0004 |         0 |    0.0004 |    0.0002 |         0 |         0 |    0.0004 |
++----------------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+
+

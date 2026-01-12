@@ -1,0 +1,35 @@
+--------------------------------------------------------------------------------
+CPU name:	AMD Ryzen 7 7700X 8-Core Processor             
+CPU type:	AMD K19 (Zen4) architecture
+CPU clock:	4.49 GHz
+--------------------------------------------------------------------------------
+Solving problem 1:
+ - space 3.125m x 3.125m (sim_params.dx=0.00625, sim_params.dy=0.00625; sim_params.nx=500, sim_params.ny=500)
+ - time 3.68285e-09s (sim_params.dt=7.3657e-12, sim_params.nt=500)
+Computing time step 50/500 (ETA: 1.04997 seconds)     Computing time step 100/500 (ETA: 0.931548 seconds)     Computing time step 150/500 (ETA: 0.815022 seconds)     Computing time step 200/500 (ETA: 0.698502 seconds)     Computing time step 250/500 (ETA: 0.582474 seconds)     Computing time step 300/500 (ETA: 0.466829 seconds)     Computing time step 350/500 (ETA: 0.349923 seconds)     Computing time step 400/500 (ETA: 0.233238 seconds)     Computing time step 450/500 (ETA: 0.116606 seconds)     
+Done: 1.16606 seconds (107.199 MUpdates/s)
+--------------------------------------------------------------------------------
+Group 1: L3
++-----------------------------+---------+-------------+
+|            Event            | Counter |  HWThread 0 |
++-----------------------------+---------+-------------+
+|       ACTUAL_CPU_CLOCK      |  FIXC1  |  5618824483 |
+|        MAX_CPU_CLOCK        |  FIXC2  |  5282099730 |
+|     RETIRED_INSTRUCTIONS    |   PMC0  | 22041180116 |
+|     CPU_CLOCKS_UNHALTED     |   PMC1  |  5351406299 |
+|       L2_PF_HIT_IN_L3       |   PMC2  |   108695668 |
+|       L2_PF_MISS_IN_L3      |   PMC3  |      642971 |
+| L2_CACHE_MISS_AFTER_L1_MISS |   PMC4  |      530294 |
++-----------------------------+---------+-------------+
+
++-------------------------+------------+
+|          Metric         | HWThread 0 |
++-------------------------+------------+
+|   Runtime (RDTSC) [s]   |     2.2924 |
+|   Runtime unhalted [s]  |     1.2510 |
+|       Clock [MHz]       |  4777.7842 |
+|           CPI           |     0.2428 |
+| L3 bandwidth [MBytes/s] |  3067.3738 |
+| L3 data volume [GBytes] |     7.0316 |
++-------------------------+------------+
+
