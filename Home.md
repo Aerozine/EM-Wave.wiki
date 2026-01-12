@@ -1,9 +1,3 @@
----
-title: Law
----
-
-
-
 # Amdahl's Law and Gustafson's Law
 
 ## Amdahl's Law
